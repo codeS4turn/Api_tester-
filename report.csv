@@ -1,0 +1,2 @@
+Timestamp,Endpoint,Method,Status,HTTP Code,Response Time
+2025-08-11 17:25:15.070835,/Prediction/Statistics?email=godlytone@gmail.com,GET,PASS,200,7.50s

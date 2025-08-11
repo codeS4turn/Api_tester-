@@ -1,0 +1,5 @@
+{
+    "dev": "https://jsonplaceholder.typicode.com",
+    "staging": "https://staging.example.com/api",
+    "prod": "https://idansurecloudapi.azurewebsites.net/api"
+}
